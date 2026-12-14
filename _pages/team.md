@@ -35,26 +35,6 @@ permalink: /team/
 ## PhD Students
 <div class="row">
 <div class="col-sm-3">
-<img src="{{ site.url }}{{ site.baseurl }}/images/teampic/Asha.jpeg" class="img-responsive" width="80%" style="float: left" /><br />
- 
-</div>
-<div class="col-sm-9">
-
-  <h4>Asha Ramanujam</h4>
-   <i> Joined the group in Fall 2021</i><br>
-   <i> B.Tech., Chemical Engineering, Indian Institute of Technology Madras, 2021</i>
-  <p> <strong> Research topic:</strong> electrification, stochastic programming </p> 
-  <p>email:
- <a href="mailto:aramanuj@purdue.edu">aramanuj@purdue.edu</a>
- </p> 
- <p>
- <a href="https://www.linkedin.com/in/asha-ramanujam/" target="_blank" class="icon"><i class="fab fa-linkedin fa-2x"></i></a>
- </p>
-</div>  </div> 
-
-
-<div class="row">
-<div class="col-sm-3">
 <img src="{{ site.url }}{{ site.baseurl }}/images/teampic/Hao.jpeg" class="img-responsive" width="80%" style="float: left" /><br />
  
 </div>
@@ -222,6 +202,25 @@ permalink: /team/
  </p>
 </div>  </div>
 
+<div class="row">
+<div class="col-sm-3">
+<img src="{{ site.url }}{{ site.baseurl }}/images/teampic/vidhi.jpg" class="img-responsive" width="80%" style="float: left" /><br />
+ 
+</div>
+<div class="col-sm-9">
+
+  <h4>Vidhi Jain</h4>
+   <i> Joined the group in Fall 2026</i><br>
+   <i> B.Tech., Chemical Engineering, Indian Institute of Technology Kanpur, 2024</i>
+  <p> <strong> Research topic:</strong> Agentic AI Framework for Autonomous Reaction-Transport Mechanism Discovery in Electrochemical Systems </p> 
+  <p>email:
+ <a href="mailto:jain1088@purdue.edu">jain1088@purdue.edu</a>
+ </p> 
+ <p>
+ <a href="https://www.linkedin.com/in/vidhi-jain-b45b97224/" target="_blank" class="icon"><i class="fab fa-linkedin fa-2x"></i></a>
+ </p>
+</div>  </div> 
+
 ## MS Students
 
 <div class="row">
@@ -248,20 +247,17 @@ permalink: /team/
 ## Visiting Scholars
 <div class="row">
 <div class="col-sm-3">
-<img src="{{ site.url }}{{ site.baseurl }}/images/teampic/laura.jpg" class="img-responsive" width="80%" style="float: left" /><br />
+<img src="{{ site.url }}{{ site.baseurl }}/images/teampic/Seungwon.jpg" class="img-responsive" width="80%" style="float: left" /><br />
 
 </div>
 <div class="col-sm-9">
 
-<h4>Laura Tatiana Villa Corzo</h4>
-<i>Joined the group in Fall 2025</i><br>
-<i>Affiliation: Undergraduate student, Chemical Engineering, Universidad Nacional de Colombia</i><br>
-<i>Research topic: optimization methods for heat integration</i>
+<h4>Seungwon Lee</h4>
+<i>Joined the group in Fall 2026</i><br>
+<i>Affiliation: PhD student, Chemical and Biological Engineering, Korea University</i><br>
+<i>Research topic: stochastic optimization for carbon dioxide removal</i>
 <p>email:
-<a href="mailto:lvillaco@purdue.edu">lvillaco@purdue.edu</a>
-</p>
-<p>
-<a href="https://www.linkedin.com/in/laura-villa-91a2a734b/" target="_blank" class="icon"><i class="fab fa-linkedin fa-2x"></i></a>
+<a href="mailto:lee6561@purdue.edu">lee6561@purdue.edu</a>
 </p>
 </div>
 </div>
@@ -270,6 +266,12 @@ permalink: /team/
 
 ## Alumni
 <br>
+
+#### PhD Students
+<p>
+  Asha Ramanujam (PhD, 2021-2025): Data Scientist, Meta
+  <a href="https://www.linkedin.com/in/asha-ramanujam/" target="_blank" class="icon" style="margin-left: 10px;"><i class="fab fa-linkedin fa-2x"></i></a>
+</p>
 
 #### Postdocs
 
@@ -390,6 +392,21 @@ permalink: /team/
 <p>
   Gabriel Canindé de Medeiros (UG Student, CS, 2025)
   <a href="https://www.linkedin.com/in/gabriel-medeiros-374a3b233/" target="_blank" class="icon" style="margin-left: 10px;"><i class="fab fa-linkedin fa-2x"></i></a>
+</p>
+
+<p>
+  Laura Tatiana Villa Corzo (UG Student, ChE, 2025)
+  <a href="https://www.linkedin.com/in/laura-villa-91a2a734b/" target="_blank" class="icon" style="margin-left: 10px;"><i class="fab fa-linkedin fa-2x"></i></a>
+</p>
+
+<p>
+  João Pedro Seibel Cervo (UG Student, CS, 2026)
+  <a href="https://www.linkedin.com/in/jo%C3%A3o-pedro-seibel-cervo-326350300/" target="_blank" class="icon" style="margin-left: 10px;"><i class="fab fa-linkedin fa-2x"></i></a>
+</p>
+
+<p>
+  Lucas de Melo Macêdo (UG Student, CS, 2026)
+  <a href="https://www.linkedin.com/in/lucas-de-melo-t57h36ffg/" target="_blank" class="icon" style="margin-left: 10px;"><i class="fab fa-linkedin fa-2x"></i></a>
 </p>
 
   <br> <br> <br> <br> <br> <br> <br> 
